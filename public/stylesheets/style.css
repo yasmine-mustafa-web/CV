@@ -1,17 +1,9 @@
 *{
     scroll-behavior: smooth;
 }
-.hero{
-    background-color: rgb(20, 19, 19);
-    object-fit: cover;
-    z-index: 999999;
-    margin: 0;
-    padding-left: 80px;
-    padding-top: 0;
-}
 nav{
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     padding: 20px 10px 0px 10px;
     background-color: black;
     margin-bottom: 0;
@@ -21,11 +13,56 @@ nav a{
     font-family: 'Poppins' , sans-serif;
     text-decoration: none;
 }
+nav button{
+    border: solid 1px rgb(165, 29, 214);
+    background: none;
+    border-radius: 25px;
+    color: white;
+    padding: 8px 12px;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
 .navRight{
     display: flex;
     gap: 10px;
 }
 .navLeft h3{
-    font-family: 'Cinzel' , sans-serif;
+    font-family: 'Cinzel' , serif;
     color: rgb(165, 29, 214);
+    font-size: xx-large;
+}
+.hero{
+    background-color: rgb(20, 19, 19);
+    object-fit: cover;
+    z-index: 999999;
+    margin: 0;
+    padding-left: 80px;
+    padding-top: 0;
+}
+.hero p{
+    color: white;
+    font-family: "Montserrat" , sans-serif;
+    margin-top: 30px;
+}
+.hero .CTA{
+    background-color: rgb(165, 29, 214);
+    border: none;
+    border-radius: 30px;
+    color: white;
+    padding: 12px 35px;
+    font-family: "Montserrat" , sans-serif;
+    font-size: 17px;
+    margin-right: 8px;
+}
+.hero button{
+    background: none;
+    border: solid 1px rgb(165, 29, 214) ;
+    border-radius: 30px;
+    color: white;
+    padding: 12px 35px;
+    font-family: "Montserrat" , sans-serif;
+    font-size: 17px;
+}
+.btns{
+    margin-top: 20px;
 }
