@@ -1,6 +1,8 @@
 *{
     scroll-behavior: smooth;
-    background-color: black;
+}
+hr{
+  color: white;
 }
 nav{
     display: flex;
@@ -37,6 +39,7 @@ nav button{
     margin: 0;
     padding-left: 80px !important;
     padding: 70px;
+    background-color: rgb(29, 29, 29);
 }
 .hero p{
     color: white;
@@ -68,11 +71,12 @@ nav button{
 .abt p{
 font-family: 'Montserrat' , sans-serif;
 }
+
 .skills h2{
 margin-bottom: 9px;
 color: white;
 }
-h2 , p{
+h2 , p , h3{
     color: white;
 }
 .skillCont{
@@ -84,12 +88,25 @@ h2 , p{
 }
 .remaining{
     padding-left: 80px;
+    background-color: black;
+}
+hr{
+    margin-right: 80px !important;
+    margin-top: 65px;
 }
 .cardsContainer{
     display: flex;
  justify-content: center;
  gap: 50px;
  flex-wrap: wrap;
+ margin: 40px 0px;
+}
+.CARD h2{
+    margin-bottom: 0;
+}
+.CARD p{
+margin: 0;
+font-family: "Fredoka" , sans-serif;
 }
 .card{
 border-radius: 20px;
@@ -113,8 +130,9 @@ width: 280px;
 }
 .card p{
     font-family: "Fredoka" , sans-serif;
+    color: rgb(165, 29, 214) ;
 }
 .card button{
     border: 1px solid rgb(165, 29, 214) ;
-
+    color: rgb(165, 29, 214) ;
 }
