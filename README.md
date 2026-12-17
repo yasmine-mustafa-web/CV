@@ -1,5 +1,4 @@
-![Protfolio Preview]
-(Screenshot_20261217_193337_Chrome.jpg)
+![Protfolio Preview](Screenshot_20261217_193337_Chrome.jpg)
 
 I wanted to make a website that proofs my work and my technical life.
 
@@ -21,7 +20,7 @@ npm install
 
 4]start the server:
 
-npm start
+node app.js
 
 5]open browser on : http://localhost:3000
 
