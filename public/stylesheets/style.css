@@ -154,4 +154,22 @@ form label{
 }
 form button{
     color: white !important;
+    transition: all 0.3s ease;
+}
+.social i{
+    text-decoration: none;
+    color: rgb(165, 29, 214) ;
+
+}
+footer{
+        background-color: rgb(29, 29, 29);
+text-align: center;
+font-size: 15px;
+font-family: "Cinzel" ,serif;
+padding-bottom: 0;
+margin-bottom: 0;
+padding: 10px;
+}
+footer p{
+    margin-bottom: 0;
 }
