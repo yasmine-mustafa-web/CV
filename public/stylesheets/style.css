@@ -64,6 +64,13 @@ nav button{
     padding: 12px 35px;
     font-family: "Montserrat" , sans-serif;
     font-size: 17px;
+
+}
+button{
+transition: all 0.3s ease;
+}
+button:hover{
+    transform: scale(1.03);
 }
 .btns{
     margin-top: 20px;
@@ -135,4 +142,16 @@ width: 280px;
 .card button{
     border: 1px solid rgb(165, 29, 214) ;
     color: rgb(165, 29, 214) ;
+}
+form input{
+    width: 40% !important;
+}
+form textarea{
+    width: 50% !important;
+}
+form label{
+    color: white !important;
+}
+form button{
+    color: white !important;
 }
